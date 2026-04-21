@@ -1,0 +1,19 @@
+# Compiled binary
+audio_capture
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Whisper model cache
+~/.cache/huggingface/
